@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="SR Connect — SR University quick department info, upcoming events, and contact links." />
+  <title>SR Connect — SR University</title>
+  <!-- ====== Branding colors: change the CSS variables below to match SRU branding ====== -->
+  <style>
+    :root{
+      --brand-primary: #003366; /* change to SRU primary color */
+      --brand-accent: #d9534f;  /* change to SRU accent color */
+      --muted: #6b7280;
+      --bg: #ffffff;
+      --container: 1100px;
+      --radius: 12px;
+      --glass: rgba(255,255,255,0.6);
+      --max-width: 1100px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial; margin:0; color:#111;background:var(--bg)}
+    .wrap{max-width:var(--max-width);margin:28px auto;padding:20px}
+    header{display:flex;align-items:center;gap:16px}
+    .logo{width:64px;height:64px;border-radius:10px;background:linear-gradient(135deg,var(--brand-primary),var(--brand-accent));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+    h1{margin:0;font-size:1.4rem}
+    .tagline{color:var(--muted);font-size:.95rem}
+
+    nav{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
+    nav a{padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--brand-primary);border:1px solid rgba(0,0,0,0.06);font-weight:600}
+
+    .hero{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin-top:20px}
+    .hero-left{flex:1;min-width:260px}
+    .hero-right{width:320px;min-width:240px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.8),rgba(255,255,255,0.95));border-radius:var(--radius);padding:16px;box-shadow:0 6px 18px rgba(12,15,20,0.06)}
+
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:16px}
+
+    .dept h3{margin:0 0 8px 0}
+    .dept p{margin:0;color:var(--muted)}
+
+    .events ul{list-style:none;padding:0;margin:0}
+    .events li{padding:12px;border-radius:8px;border:1px solid rgba(0,0,0,0.04);margin-bottom:10px}
+    .meta{font-size:.85rem;color:var(--muted)}
+
+    footer{margin-top:28px;padding:18px;border-top:1px solid rgba(0,0,0,0.04);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+
+    .btn{display:inline-block;padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:700}
+    .btn-primary{background:var(--brand-primary);color:#fff}
+    .btn-outline{border:1px solid var(--brand-primary);color:var(--brand-primary);background:transparent}
+
+    @media (max-width:720px){.hero{flex-direction:column}.hero-right{width:100%}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo" aria-hidden="true">SR</div>
+      <div>
+        <h1>SR Connect <small class="tagline">— Your quick campus directory & events</small></h1>
+        <div class="tagline">SR University | Connect · Learn · Grow</div>
+      </div>
+    </header>
+
+    <nav aria-label="Quick navigation">
+      <a href="#departments">Departments</a>
+      <a href="#events">Upcoming Events</a>
+      <a href="#contact">Contact</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-left">
+        <div class="card">
+          <h2 id="about">Welcome to SR Connect</h2>
+          <p class="tagline">A lightweight, static portal for students to quickly view department details, upcoming events, and important contacts. This page is intentionally minimal so it loads fast on low-end devices.</p>
+          <p><strong>How to use:</strong> Click a department to expand details, or use the contact links to reach offices and student services.</p>
+        </div>
+
+        <section id="departments" style="margin-top:14px">
+          <h2>Departments</h2>
+          <div class="grid">
+            <article class="card dept" role="region" aria-labelledby="d1">
+              <h3 id="d1">Computer Science & Engineering</h3>
+              <p>HOD: Dr. A. Kumar<br/>Programs: B.Tech, M.Tech, PhD<br/>Location: Block A, 3rd Floor</p>
+              <p><a class="btn btn-outline" href="#contact">Contact Dept</a></p>
+            </article>
+
+            <article class="card dept" role="region" aria-labelledby="d2">
+              <h3 id="d2">Electronics & Communication</h3>
+              <p>HOD: Prof. S. Reddy<br/>Programs: B.Tech, M.Tech<br/>Location: Block B, Ground Floor</p>
+              <p><a class="btn btn-outline" href="#contact">Contact Dept</a></p>
+            </article>
+
+            <article class="card dept" role="region" aria-labelledby="d3">
+              <h3 id="d3">School of Business</h3>
+              <p>HOD: Dr. M. Sharma<br/>Programs: BBA, MBA<br/>Location: Block C, 2nd Floor</p>
+              <p><a class="btn btn-outline" href="#contact">Contact Dept</a></p>
+            </article>
+
+            <article class="card dept" role="region" aria-labelledby="d4">
+              <h3 id="d4">Applied Sciences</h3>
+              <p>HOD: Dr. L. Patel<br/>Programs: Physics, Chemistry, Mathematics<br/>Location: Block D</p>
+              <p><a class="btn btn-outline" href="#contact">Contact Dept</a></p>
+            </article>
+          </div>
+        </section>
+
+      </div>
+
+      <aside class="hero-right">
+        <div class="card events" id="events">
+          <h2>Upcoming Events</h2>
+          <ul>
+            <li>
+              <strong>Tech Talk: AI in Practice</strong>
+              <div class="meta">Nov 25, 2025 — Auditorium | 11:00 AM</div>
+              <p>Guest speaker: Dr. N. Rao (Industry Research). Open to all students.</p>
+            </li>
+
+            <li>
+              <strong>Hackathon 24-hr</strong>
+              <div class="meta">Dec 5–6, 2025 — Innovation Lab</div>
+              <p>Form teams of up to 4. Registration link: <a href="#">Register</a></p>
+            </li>
+
+            <li>
+              <strong>Placement Drive: TechCorp</strong>
+              <div class="meta">Dec 12, 2025 — Placement Cell</div>
+              <p>Selected branches: CSE, ECE, IT. Visit Placement portal for eligibility.</p>
+            </li>
+          </ul>
+          <p style="margin-top:8px"><a class="btn btn-primary" href="#contact">Report an Event</a></p>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h3>Quick Links</h3>
+          <p class="meta">Useful student links</p>
+          <ul style="margin:0;padding-left:18px">
+            <li><a href="#">Learning Management System (LMS)</a></li>
+            <li><a href="#">Library Catalog</a></li>
+            <li><a href="#">Placement Portal</a></li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+
+    <section id="contact" style="margin-top:22px">
+      <h2>Contact & Office Hours</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Student Services</h3>
+          <p class="meta">Phone: +91 40 1234 5678<br/>Email: <a href="mailto:studentservices@sruniversity.edu">studentservices@sruniversity.edu</a><br/>Hours: Mon–Fri 9:30–5:00</p>
+        </div>
+
+        <div class="card">
+          <h3>Academic Affairs</h3>
+          <p class="meta">Phone: +91 40 8765 4321<br/>Email: <a href="mailto:academics@sruniversity.edu">academics@sruniversity.edu</a><br/>Hours: Mon–Fri 9:30–6:00</p>
+        </div>
+
+        <div class="card">
+          <h3>Placement Cell</h3>
+          <p class="meta">Phone: +91 40 9999 9999<br/>Email: <a href="mailto:placements@sruniversity.edu">placements@sruniversity.edu</a></p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <small>© SR University — SR Connect. Built for quick access and mobile-friendliness.</small>
+      <div>
+        <a href="#" class="btn btn-outline">Feedback</a>
+        <a href="#" class="btn btn-primary" style="margin-left:8px">Official Site</a>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Optional small script: smooth scroll for on-page links -->
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',e=>{
+        const target = document.querySelector(a.getAttribute('href'));
+        if(target){ e.preventDefault(); target.scrollIntoView({behavior:'smooth',block:'start'}); }
+      })
+    })
+  </script>
+
+  <!--
+    NOTES FOR THE TEAM:
+    - Replace colors at :root with SR University official colors and the logo block with your SVG or image.
+    - Put this file at the repo root as index.html. GitHub Pages serves index.html automatically.
+    - If you add assets (images/CSS), push them in an assets/ folder and reference with relative paths.
+  -->
+</body>
+</html>
